@@ -6,7 +6,7 @@
 * (FR6) The system COULD create  a training calendar   each time that the user gets new workouts.
 * (FR7) IF the user is logged in, THEN THE HoopXpert website COULD PROVIDE THE user WITH THE ABILITY TO chat with trainers from the website each time that the the user needs extra help.
 * (FR8) The system SHALL generate performance analysis each 7 days.
-* (FR9) THE system COULD generate notificacionas and alerts   for workouts or updates each time that something new is generated.
+* (FR9) THE system COULD generate notifications and alerts   for workouts or updates each time that something new is generated.
 * (FR10) The system SHALL modify the routines and workouts  based on user progress.
 * (FR11) The system SHOULD have a support and AQ section  to resolve doubts.
 * (FR12) The system SHALL generate a database  with statistics of each user each time that a new data is registered.
