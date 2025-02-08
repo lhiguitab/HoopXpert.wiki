@@ -29,7 +29,6 @@
 * [Product Vision Board](https://github.com/lhiguitab/HoopXpert/wiki/Product-Vision)
 * [Information Gathering](https://github.com/lhiguitab/HoopXpert/wiki/Information-Gathering)
 * [Requirements Priorization](https://github.com/lhiguitab/HoopXpert/wiki/Requirements-Priorization)
-* [Project References](https://github.com/lhiguitab/HoopXpert/wiki/Project-References)
 * [Functional Requirements](https://github.com/lhiguitab/HoopXpert/wiki/Functional-Requirements)
 * [Domain Model](https://github.com/lhiguitab/HoopXpert/wiki/Domain-Model)
 
