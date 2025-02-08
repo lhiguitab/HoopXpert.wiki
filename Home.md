@@ -2,8 +2,8 @@
 
 
 ## Deliverables
-1. [Deriverable 1](https://github.com/lhiguitab/HoopXpert/wiki/Deriverable-1)
-2. Deliverable 2
+1. [Deliverable 1](https://github.com/lhiguitab/HoopXpert/wiki/Deriverable-1)
+2. [Deliverable 1](https://github.com/lhiguitab/HoopXpert/wiki/Deriverable-2)
 3. Deliverable 3
 4. Deliverable 4
 
