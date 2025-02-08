@@ -2,7 +2,7 @@
 
 
 ## Deliverables
-1. [Derivable 1](https://github.com/lhiguitab/HoopXpert/wiki/Derivable-1)
+1. [Deriverable 1](https://github.com/lhiguitab/HoopXpert/wiki/Derivable-1)
 2. Deliverable 2
 3. Deliverable 3
 4. Deliverable 4
