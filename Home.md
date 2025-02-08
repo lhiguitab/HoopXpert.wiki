@@ -4,8 +4,8 @@
 ## Deliverables
 1. [Deliverable 1](https://github.com/lhiguitab/HoopXpert/wiki/Deliverable-1)
 2. [Deliverable 1](https://github.com/lhiguitab/HoopXpert/wiki/Deliverable-2)
-3. Deliverable 3
-4. Deliverable 4
+3. [Deliverable 3](https://github.com/lhiguitab/HoopXpert/wiki/Deliverable-3)
+4. [Deliverable 4](https://github.com/lhiguitab/HoopXpert/wiki/Deliverable-4)
 
 ## Weeklys
 1. Weekly 1
