@@ -8,8 +8,8 @@
 4. [Deliverable 4](https://github.com/lhiguitab/HoopXpert/wiki/Deliverable-4)
 
 ## Weeklys
-1. Weekly 1
-2. Weekly 2
+1. [Weekly 1](https://github.com/lhiguitab/HoopXpert/wiki/Weekly-1)
+2. [Weekly 2](https://github.com/lhiguitab/HoopXpert/wiki/Weekly-2)
 3. Weekly 3
 4. Weekly 4
 5. Weekly 5
