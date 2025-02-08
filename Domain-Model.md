@@ -1,3 +1,4 @@
+## Domain Model
 ![image](https://github.com/user-attachments/assets/aac09d6a-4dde-4032-b5ba-7e76e370182b)
 
 ## Entities
