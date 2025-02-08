@@ -1,0 +1,35 @@
+# Welcome to the HoopXpert wiki!
+
+
+## Deliverables
+1. Deliverable 1
+2. Deliverable 2
+3. Deliverable 3
+4. Deliverable 4
+
+## Weeklys
+1. Weekly 1
+2. Weekly 2
+3. Weekly 3
+4. Weekly 4
+5. Weekly 5
+6. Weekly 6
+7. Weekly 7
+8. Weekly 8
+9. Weekly 9
+10. Weekly 10
+11. Weekly 11
+12. Weekly 12
+13. Weekly 13
+14. Weekly 14
+15. Weekly 15
+
+## Activities
+* Team Members
+* Product Vision Board
+* Information Gathering
+* Requirements Priorization
+* Project References
+* Functional Requirements
+* Domain Model
+
