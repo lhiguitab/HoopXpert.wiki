@@ -10,19 +10,19 @@
 ## Weeklys
 1. [Weekly 1](https://github.com/lhiguitab/HoopXpert/wiki/Weekly-1)
 2. [Weekly 2](https://github.com/lhiguitab/HoopXpert/wiki/Weekly-2)
-3. Weekly 3
-4. Weekly 4
-5. Weekly 5
-6. Weekly 6
-7. Weekly 7
-8. Weekly 8
-9. Weekly 9
-10. Weekly 10
-11. Weekly 11
-12. Weekly 12
-13. Weekly 13
-14. Weekly 14
-15. Weekly 15
+3. [Weekly 3](https://github.com/lhiguitab/HoopXpert/wiki/Weekly-3)
+4. [Weekly 4](https://github.com/lhiguitab/HoopXpert/wiki/Weekly-4)
+5. [Weekly 5](https://github.com/lhiguitab/HoopXpert/wiki/Weekly-5)
+6. [Weekly 6](https://github.com/lhiguitab/HoopXpert/wiki/Weekly-6)
+7. [Weekly 7](https://github.com/lhiguitab/HoopXpert/wiki/Weekly-7)
+8. [Weekly 8](https://github.com/lhiguitab/HoopXpert/wiki/Weekly-8)
+9. [Weekly 9](https://github.com/lhiguitab/HoopXpert/wiki/Weekly-9)
+10. [Weekly 10](https://github.com/lhiguitab/HoopXpert/wiki/Weekly-10)
+11. [Weekly 11](https://github.com/lhiguitab/HoopXpert/wiki/Weekly-11)
+12. [Weekly 12](https://github.com/lhiguitab/HoopXpert/wiki/Weekly-12)
+13. [Weekly 13](https://github.com/lhiguitab/HoopXpert/wiki/Weekly-13)
+14. [Weekly 14](https://github.com/lhiguitab/HoopXpert/wiki/Weekly-14)
+15. [Weekly 15](https://github.com/lhiguitab/HoopXpert/wiki/Weekly-15)
 
 ## Activities
 * Team Members
