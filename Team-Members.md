@@ -1,6 +1,6 @@
-## SCRUM Master:
+## SCRUM Master
 Lucas Higuita Bedoya.
 
-## Developers:
+## Developers
 * Daniel Arcila Salazar.
 * Lucas Higuita Bedoya.
