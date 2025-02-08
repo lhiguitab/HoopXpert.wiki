@@ -25,11 +25,11 @@
 15. [Weekly 15](https://github.com/lhiguitab/HoopXpert/wiki/Weekly-15)
 
 ## Activities
-* Team Members
-* Product Vision Board
-* Information Gathering
-* Requirements Priorization
-* Project References
-* Functional Requirements
-* Domain Model
+* [Team Members](https://github.com/lhiguitab/HoopXpert/wiki/Team-Members)
+* [Product Vision Board](https://github.com/lhiguitab/HoopXpert/wiki/Product-Vision)
+* [Information Gathering](https://github.com/lhiguitab/HoopXpert/wiki/Information-Gathering)
+* [Requirements Priorization](https://github.com/lhiguitab/HoopXpert/wiki/Requirements-Priorization)
+* [Project References](https://github.com/lhiguitab/HoopXpert/wiki/Project-References)
+* [Functional Requirements](https://github.com/lhiguitab/HoopXpert/wiki/Functional-Requirements)
+* [Domain Model](https://github.com/lhiguitab/HoopXpert/wiki/Domain-Model)
 
