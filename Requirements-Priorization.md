@@ -5,7 +5,7 @@ We used the MoSCoW method to categorizes the requirements into four levels of pr
 * Won't Have (W).
 
 ## Must Have (M)
-* **User registration and authentication:** Create account and access  their profiles.
+* **User registration:** Create account and access  their profiles.
 * **Personalized profile creation:** Users can enter information such as age, training level and goals.
 * **Automatic routine generation:** Create personalized workouts based on user needs.
 * **Progress tracking:** Progress with statistics.
