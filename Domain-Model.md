@@ -1,5 +1,7 @@
 ## Domain Model
 ![image](https://github.com/user-attachments/assets/aac09d6a-4dde-4032-b5ba-7e76e370182b)
+![image](https://github.com/user-attachments/assets/01f742e0-8e8a-40ab-bec6-ed45923d2c46)
+
 
 ## Entities
 1. User.
