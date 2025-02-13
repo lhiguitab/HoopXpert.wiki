@@ -32,4 +32,4 @@
 * [Functional Requirements](https://github.com/lhiguitab/HoopXpert/wiki/Functional-Requirements)
 * [Domain Model](https://github.com/lhiguitab/HoopXpert/wiki/Domain-Model)
 * [Pitch](https://github.com/lhiguitab/HoopXpert/wiki/Pitch)
-* [High Level Design]()
+* [High Level Design](https://github.com/lhiguitab/HoopXpert/wiki/High-Level-Design)
