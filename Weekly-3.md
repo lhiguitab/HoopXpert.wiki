@@ -9,7 +9,7 @@ I am currently facing a problem between django and Visual Studio, the connection
 
 # Lucas Higuita Bedoya
 ## What did you do last week?
-I started planning how will the web application look like with some templates in the internet, I helped doing the high level design, and I'm constantly improving the GitHub with corrections that the teacher gave us or complementing information that already were in the GitHub.
+I started planning how will the web application look like with some templates in the internet, I helped doing the high level design, and I'm constantly improving the GitHub with corrections that the teacher gave us or complementing information that already were in the GitHub. Also, I'm finishing the backlog.
 ## What will you do this week?
 I will start developing the front page and three fundamental requirements. We will finish the pitch and complete the high level design.
 ## Is there an obstacle?
