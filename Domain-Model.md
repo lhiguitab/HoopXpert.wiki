@@ -9,7 +9,7 @@
 5. Payment.
 6. Subscription Plan.
 7. Community.
-8. Notifications.
+8. Notification.
 9. Profile.
 10. Progress Tracking.
 
