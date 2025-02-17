@@ -84,9 +84,15 @@ This source provide us a data base that we could use with the users.
 
 # 3. Specific Requirements.
 ## 3.1. External Interfaces
-* **Player stats API:** Collects shooting, passing, and defensive metrics.
-* **Dashboard UI:** Displays real-time analytics.
-* **Data export feature:** Exports game data in CSV format.
+| Name of item             | Description of purpose                                   | Source of input or destination of output | Valid range, accuracy, and/or tolerance | Units of measure | Timing                 | Relationships to other inputs/outputs  | Screen formats/organization       | Window formats/organization        | Data formats   | Command formats | Endmessages |
+|--------------------------|---------------------------------------------------------|------------------------------------------|----------------------------------------|----------------|------------------------|---------------------------------------|---------------------------------|---------------------------------|----------------|----------------|------------|
+| Player stats API        | Collects shooting, passing, and defensive metrics       | External data sources and game records  | High accuracy, real-time updates      | Points, percentages | Real-time or post-game updates | Connected to Dashboard UI, Notification System API | Tabular and graphical views   | Responsive web UI                 | SQL, JSON      | Python scripts, SQL queries | Success, error codes |
+| Dashboard UI            | Displays real-time analytics                            | Internal system interface               | Accurate to collected data            | Various statistical metrics | Continuous refresh based on data stream | Receives input from Player stats API, Notification System API | Interactive charts, tables   | Full-screen web interface         | HTML, SQL      | Python scripts, SQL queries | Confirmation alerts, error messages |
+| User Authentication API | Manages user login and access control                   | External authentication services        | Secure authentication, token validity | Auth tokens, user roles | On login attempt or session validation | Required for all user-restricted features | Login and account management UI | Modal login screen, account settings | SQL, JSON      | Python scripts, SQL queries | Success, failure, timeout |
+| Notification System API | Sends game updates, player alerts, and performance reports | Internal event triggers and user preferences | High accuracy, instant delivery       | Text messages, push notifications, emails | Real-time or scheduled | Receives data from Player stats API, Dashboard UI | Pop-up alerts, mobile push notifications | Notification center, message inbox | SQL, JSON      | Python scripts, SQL queries | Message sent, delivery failed |
+| Cloud Storage Integration | Saves and retrieves game data from cloud platforms | Cloud-based storage services            | Secure, scalable storage              | Database records, files | Continuous sync         | Stores Player stats API, Dashboard UI, Reports | File upload interface, auto-sync | Cloud backup settings | SQL, JSON      | Python scripts, SQL queries | File uploaded, sync failure |
+
+
 
 ## 3.2. Functions
 * (FR1) IF the user is logged out, THEN the HoopXpert web application SHALL provide the user WITH THE ABILITY TO log in to access personalized content and features. **VALIDATION CRITERIA:** User is successfully authenticated and granted access.
