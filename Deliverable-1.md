@@ -150,7 +150,7 @@ This source provide us a data base that we could use with the users.
 * (DC5) All critical functions SHALL execute within 3 seconds, including login, workout plan generation, and progress updates.
 
 # 4. Video.
-[YouTube Link for the Video]()
+[YouTube Link for the Video](https://youtu.be/hv7Lswex5F0)
 
 # 5. Project Management.
 [GitHub Repository](https://github.com/lhiguitab/HoopXpert/wiki)
