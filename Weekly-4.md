@@ -1,9 +1,12 @@
 # Daniel Arcila Salazar
 ## What did you do last week?
+I worked on the mock-up of the wep app for HoopXpert, I also contributted to finishing the deliverable 1. I changed some things for the pitch and practiced multiple times so it looks as natural as possible.  
 
 ## What will you do this week?
+I will help my partner with the code for the requirements, I will solve the problem with the connections between Django and Visual Studio code. 
 
 ## Is there an obstacle?
+there is a big obstacle that is slowing my progress with the project, the connections bewteen Django with visual Studio and Github with Visual studio does not want to work. 
 
 ***
 
