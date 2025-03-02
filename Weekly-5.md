@@ -1,10 +1,12 @@
 # Daniel Arcila Salazar
 ## What did you do last week?
+I took into account some feedback that the teacher and students gave us and made some changes in the mock up, I helped my partner with the things that we were missing from the sprint 1.
 
 ## What will you do this week?
+We will organize ourselves for the sprint 2, and work on the second workshop that will help us develop HoopXpert.
 
 ## Is there an obstacle?
-
+In this moment I do not have any obstacles
 ***
 
 # Lucas Higuita Bedoya
