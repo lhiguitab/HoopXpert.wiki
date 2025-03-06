@@ -32,3 +32,4 @@
 * [Domain Model](https://github.com/lhiguitab/HoopXpert/wiki/Domain-Model)
 * [Pitch](https://github.com/lhiguitab/HoopXpert/wiki/Pitch)
 * [High Level Design](https://github.com/lhiguitab/HoopXpert/wiki/High-Level-Design)
+* [Data Model](https://github.com/lhiguitab/HoopXpert/wiki/Data-Model)
