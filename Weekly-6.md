@@ -1,9 +1,12 @@
 # Daniel Arcila Salazar
 ## What did you do last week?
+I worked in the diagrams with my partner, we developed the data and components diagrams. We also organized ourselves for the sprint 2.
 
 ## What will you do this week?
+I will work on the requirements that are designated to me for the srpint 2 and I will do some changes to the diagrams with my teammate.
 
 ## Is there an obstacle?
+Rigth now there is no obstacles
 
 ***
 
