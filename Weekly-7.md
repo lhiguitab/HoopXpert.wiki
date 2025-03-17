@@ -1,10 +1,12 @@
 # Daniel Arcila Salazar
 ## What did you do last week?
+I made some corrections to the component diagram, made the deployment diagram, changed some things to the mockup and did some work in my functional requirements
 
 ## What will you do this week?
+I will finish developping my functional requirements for the sprint 2.
 
 ## Is there an obstacle?
-
+I had some problems with the mockup, more specific recording the video for the mockup.
 ***
 
 # Lucas Higuita Bedoya
