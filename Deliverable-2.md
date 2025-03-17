@@ -10,7 +10,8 @@
 
 # 3. Repository
 
-# 4. Video
+# 4. Video.
+[YouTube Link for the Video](https://youtu.be/hv7Lswex5F0)
 
-# 5. Project Management
-
+# 5. Project Management.
+[GitHub Repository](https://github.com/lhiguitab/HoopXpert/wiki)
