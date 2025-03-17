@@ -3,6 +3,7 @@
 ## 1.1. Deployment Diagram
 
 ## 1.2. Component Diagram
+![WhatsApp Image 2025-03-16 at 11 52 07 PM](https://github.com/user-attachments/assets/8baae2c2-ee30-48bd-a8c4-70b43e8954b0)
 
 ## 1.3. Data Model
 
