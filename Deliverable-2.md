@@ -9,9 +9,11 @@
 # 2. Mockups
 
 # 3. Repository
+[GitHub Repository](https://github.com/lhiguitab/HoopXpert)
 
 # 4. Video.
 [YouTube Link for the Video](https://youtu.be/hv7Lswex5F0)
 
 # 5. Project Management.
-[GitHub Repository](https://github.com/lhiguitab/HoopXpert/wiki)
+* [GitHub Wiki](https://github.com/lhiguitab/HoopXpert/wiki)
+* [GitHub Project Backlog](https://github.com/users/lhiguitab/projects/4)
