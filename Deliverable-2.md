@@ -7,6 +7,7 @@
 ## 1.3. Data Model
 
 # 2. Mockups
+[Uizard link for the mockup](https://app.uizard.io/p/74a14b21)
 
 # 3. Repository
 [GitHub Repository](https://github.com/lhiguitab/HoopXpert)
