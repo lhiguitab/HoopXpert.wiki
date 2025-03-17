@@ -1,6 +1,7 @@
 # 1. Architecture & Data
 
 ## 1.1. Deployment Diagram
+![WhatsApp Image 2025-03-17 at 12 42 34 AM](https://github.com/user-attachments/assets/3b353ba5-b630-45e0-bcce-b82beb1b9e7f)
 
 ## 1.2. Component Diagram
 ![WhatsApp Image 2025-03-16 at 11 52 07 PM](https://github.com/user-attachments/assets/8baae2c2-ee30-48bd-a8c4-70b43e8954b0)
