@@ -28,7 +28,7 @@ The Drill and Recovery_Exercise tables may undergo modifications in the future. 
 [GitHub Repository](https://github.com/lhiguitab/HoopXpert)
 
 # 4. Video.
-[YouTube Link for the Video](https://youtu.be/hv7Lswex5F0)
+[YouTube Link for the Video](https://youtu.be/ulAQJOGJwrU)
 
 # 5. Project Management.
 * [GitHub Wiki](https://github.com/lhiguitab/HoopXpert/wiki)
