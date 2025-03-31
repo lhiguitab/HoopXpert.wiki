@@ -9,7 +9,10 @@
 
 # Lucas Higuita Bedoya
 ## What did you do last week?
+Last week I finished all the requirements related with the Sprint 2. Also, we restructured some diagrams before the deliverable so we can have relationship between each diagram.
 
 ## What will you do this week?
+This week I will focus developing the worksheet 3.
 
 ## Is there an obstacle?
+None.
