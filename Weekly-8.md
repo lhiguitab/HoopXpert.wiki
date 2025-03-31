@@ -12,9 +12,9 @@
 Last week I finished all the requirements related with the Sprint 2. Also, we restructured some diagrams before the deliverable so we can have relationship between each diagram.
 
 ## What will you do this week?
-This week I will focus developing the worksheet 3.
+This week I will start planning the requirements we are going to develop in the Sprint 3.
 
 ## Is there an obstacle?
 None.
 
-# March 27 / 2025
+# March 20 / 2025
