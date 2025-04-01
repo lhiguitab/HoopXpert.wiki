@@ -1,10 +1,12 @@
 # Daniel Arcila Salazar
 ## What did you do last week?
+I did not do any progress in the coding, but we planned the requirements that we are going to be working in the sprint 3.
 
 ## What will you do this week?
+I will be focusing on the worksheet 3, because it may help us developing our project.
 
 ## Is there an obstacle?
-
+No there are no obstacles in this moment.
 ***
 
 # Lucas Higuita Bedoya
