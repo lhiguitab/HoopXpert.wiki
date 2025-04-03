@@ -1,4 +1,4 @@
-## Estado de Cumplimiento
+## Ussability Principles
 
 | Principio | Descripción | Cumple |
 |-----------|------------|--------|
