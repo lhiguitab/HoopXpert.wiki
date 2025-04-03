@@ -34,3 +34,4 @@
 * [High Level Design](https://github.com/lhiguitab/HoopXpert/wiki/High-Level-Design)
 * [Data Model](https://github.com/lhiguitab/HoopXpert/wiki/Data-Model)
 * [Component Diagram](https://github.com/lhiguitab/HoopXpert/wiki/Component-Diagram)
+* [Logo/Slogan/Colors](Logo-Slogan-Colors)
