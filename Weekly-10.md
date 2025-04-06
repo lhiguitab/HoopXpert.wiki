@@ -1,10 +1,12 @@
 # Daniel Arcila Salazar
 ## What did you do last week?
+I finished planning the sprint 3 with my teammate, I started to work in the part of data analytics of the project.
 
 ## What will you do this week?
+I will continue working in the data analytics, more specific in the requirement of weekle performance analysis.
 
 ## Is there an obstacle?
-
+There are no obstacles.
 ***
 
 # Lucas Higuita Bedoya
