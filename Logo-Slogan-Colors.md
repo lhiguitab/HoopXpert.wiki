@@ -5,6 +5,6 @@
 "Raise your game, dominate the court"
 
 # Colors
-* Orange: Dominant color that represents energy, enthusiasm, and the color of the basketball. (Main)
-* Black: For graphic elements, silhouettes, and main text, providing contrast and elegance.
-* White: For backgrounds and text on dark areas, providing clarity and visual cleanliness.
+* **Orange:** Dominant color that represents energy, enthusiasm, and the color of the basketball. (Main)
+* **Black:** For graphic elements, silhouettes, and main text, providing contrast and elegance.
+* **White:** For backgrounds and text on dark areas, providing clarity and visual cleanliness.
