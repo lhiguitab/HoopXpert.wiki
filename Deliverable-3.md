@@ -5,7 +5,7 @@
 ### Changes Made.
 In this diagram we didn-t make any change because everything we put in the diagram we have used or we think we are goign to use it in the last sprint.
 ## 1.2. Component Diagram.
-![WhatsApp Image 2025-04-24 at 9 45 11 AM](https://github.com/user-attachments/assets/823ef13c-a511-4c4a-b9d1-10adce25d7df)
+![WhatsApp Image 2025-04-24 at 10 45 17 AM](https://github.com/user-attachments/assets/c3e25176-e0c2-40fe-b66f-6da20f6374a1)
 
 ### Changes Made.
 In this  diagram we added the connection between components and changed some requirements to the components that they actually belong.
