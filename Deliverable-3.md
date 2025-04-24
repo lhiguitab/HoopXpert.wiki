@@ -140,7 +140,7 @@ We changed the names of some variables so we have the same information in the di
 [GitHub Repository](https://github.com/lhiguitab/HoopXpert)
 
 # 4. Video.
-[YouTube Link for the Video](https://youtu.be/ulAQJOGJwrU)
+[YouTube Link for the Video]()
 
 # 5. Project Management.
 ## 5.1. Backlog.
