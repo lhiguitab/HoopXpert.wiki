@@ -134,7 +134,7 @@ We changed the names of some variables so we have the same information in the di
 | Recovery_Exercise_ID| integer (FK) | Reference to `Recovery_Exercise`     |
 
 # 2. Corporate Image.
-
+![image](https://github.com/user-attachments/assets/7057422f-d2ce-40d7-beea-f57b60f33b35)
 
 # 3. Repository.
 [GitHub Repository](https://github.com/lhiguitab/HoopXpert)
