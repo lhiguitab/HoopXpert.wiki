@@ -148,4 +148,7 @@ We changed the names of some variables so we have the same information in the di
 ## 5.2. Weekly Meetings.
 [GitHub Weeklys](https://github.com/lhiguitab/HoopXpert/wiki#weeklys)
 ## 5.3. Retrospective.
+### - What should we continue to do (best practices)?
+### - What should we start doing (process improvements)?
+### - What should we stop doing (process problems and bottlenecks)?
 
