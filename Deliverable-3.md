@@ -150,6 +150,14 @@ We changed the names of some variables so we have the same information in the di
 [GitHub Weeklys](https://github.com/lhiguitab/HoopXpert/wiki#weeklys)
 ## 5.3. Retrospective.
 ### - What should we continue to do (best practices)?
-### - What should we start doing (process improvements)?
-### - What should we stop doing (process problems and bottlenecks)?
+- Planning the sprint, including requirements and activities with deadlines, always keeping delivery dates in mind.
+- Distributing the work effectively, both in sub-teams and individually, using agile development methods and GitHub as the main development tool.
 
+### - What should we start doing (process improvements)?
+- Meeting established deadlines and fulfilling the validation criteria for each user story.
+- Communicating effectively about tasks and user stories to maintain an up-to-date sprint plan.
+
+### - What should we stop doing (process problems and bottlenecks)?
+- Spending too much time stuck on problems unnecessarily.
+- Merging everyone's work only at the end, to avoid merge conflicts.
+- Leave requirements to the last week of the sprint.
