@@ -1,10 +1,12 @@
 # Daniel Arcila Salazar
 ## What did you do last week?
+I planned with my teanmate on how we are going to orginece ourselves for the next and last sprint. 
 
 ## What will you do this week?
+I am going to do some research on how to implement a better progress tracking and use it for the weekly performance analysis.
 
 ## Is there an obstacle?
-
+None
 ***
 
 # Lucas Higuita Bedoya
