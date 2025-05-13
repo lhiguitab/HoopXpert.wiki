@@ -11,7 +11,12 @@ None.
 
 # Lucas Higuita Bedoya
 ## What did you do last week?
+I'm implementing the Recovery Plans requirement and thinking how we can improve more the interfacer for the users.
 
 ## What will you do this week?
+I will finish all the requiremenrts I have to do and start comparing our diagrams with our web application.
 
 ## Is there an obstacle?
+None.
+
+# May 09 / 2025
