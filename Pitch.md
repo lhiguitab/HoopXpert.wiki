@@ -18,9 +18,11 @@ Our web application not only addresses the lack of access to specialized trainin
 
 - Intuitive and easy-to-navigate interface.
 - Basketball-specific training programs tailored to each player's level.
+- Gym routines for basketball players.
+- Recovery plans for the perfect muscle recovery process.
 - Accessible options for those who cannot afford private coaches.
 
 This allows players to improve their performance **efficiently and conveniently**, helping them **maximize their potential** in the sport.
 
 ## Project Status
-Currently, the project is in the development phase. We have completed the main interface and the creation of personalized user accounts, and we are working to implement specific exercise routines for each player.
+The project is in its deployment phase, with the minimum requirements for an optimal functioning of the web application. An intuitive interface for basketball players to improve their skills in an easy way and in a few clicks.
