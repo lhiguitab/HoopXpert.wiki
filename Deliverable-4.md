@@ -1,5 +1,5 @@
 # 1. Project requirements
-| Requirement Identifier | Requirement Description | Developed (Yes / No) | Sprint    |
+| Requirement Identifier | Requirement Description | Developed (Yes/No) | Sprint    |
 |------------------------|-------------------------|-----------------------|-----------|
 | FR1 | User login system to access personalized content and features. | Yes| SPRINT 1 |
 | FR2 | User logout functionality for session management.              | Yes| SPRINT 1 |
