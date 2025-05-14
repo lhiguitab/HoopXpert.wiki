@@ -38,11 +38,11 @@
 # 3. Usability analysis
 | Comment/Observation | Possible Improvement Action | Improvement Implementation (Yes / No)
 |------------------------|-------------------------|-----------------------|
-|                     | User login system to access personalized content and features. | Yes                   | 
-|                     | User logout functionality for session management.              | Yes                   |
-|                     | User profile personalization with details and preferences.     | Yes                   |
-|                     | Generate personalized workout plans upon request.              | Yes                   |
-|                     | Update user progress stats after each training session.        | Yes                   |
+| Algunos links de demostraciones para ejercicios no funcionan o directamente no estan activados.                     | User login system to access personalized content and features. | No                  | 
+| Hay demasiado naranja en la interfaz grafica del proyecto                    | User logout functionality for session management.              | No                   |
+| Poder llevar promedio por ejercicio de peso para asi poder notar mejoras mas rapido                   | User profile personalization with details and preferences.     | No                   |
+| Intuitiva y amigable para interacciones con el usuario. Tiene un tiempo de respuesta muy corto                    | Generate personalized workout plans upon request.              | Yes                   |
+| Organizacion de graficas y almacenamiento de datos podria mejorar pues son del tamaño de toda la pagina.                    | Update user progress stats after each training session.        | No                   |
 
 # 4. Repository
 [GitHub Repository](https://github.com/lhiguitab/HoopXpert)
