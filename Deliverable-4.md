@@ -32,17 +32,19 @@
 ### Changes Made.
 
 ## 2.3. Data Model
-![image](https://github.com/user-attachments/assets/6fd39f0e-543f-4ab7-8c0f-16f0b0b60158)
+![image](https://github.com/user-attachments/assets/9603895e-4d1f-4f8c-a0de-8c9799c9f28a)
 ### Changes Made.
+I changed the variable names to be the same variables used in the code, corrected the database connections. I changed the Recovery Plan and Recovery Exercise variables with the variables that were actually used to create the tables in the project.
+Now this diagram shows all the data stored in the project database.
 
 # 3. Usability analysis
 | Comment/Observation | Possible Improvement Action | Improvement Implementation (Yes / No)
 |------------------------|-------------------------|-----------------------|
-| Algunos links de demostraciones para ejercicios no funcionan o directamente no estan activados.                     | User login system to access personalized content and features. | No                  | 
-| Hay demasiado naranja en la interfaz grafica del proyecto                    | User logout functionality for session management.              | No                   |
-| Poder llevar promedio por ejercicio de peso para asi poder notar mejoras mas rapido                   | User profile personalization with details and preferences.     | No                   |
-| Intuitiva y amigable para interacciones con el usuario. Tiene un tiempo de respuesta muy corto                    | Generate personalized workout plans upon request.              | Yes                   |
-| Organizacion de graficas y almacenamiento de datos podria mejorar pues son del tamaño de toda la pagina.                    | Update user progress stats after each training session.        | No                   |
+| Some demonstration links for exercises do not work or are not activated. | Review and fix broken or inactive links; ensure all exercise demos are properly embedded. | No                  | 
+| There is too much orange in the graphical interface of the project. | Allow users to customize the color scheme or switch to a more neutral design palette. | No                   |
+| Ability to track average weight per exercise to notice progress more quickly. | Implement tracking and display of average weight lifted per exercise over time. | No                   |
+| Intuitive and user-friendly interaction. Very short response time. | Enhance personalized user experience by generating workout plans based on preferences. | Yes                   |
+| Graph organization and data storage could improve, as they take up the whole page. | Redesign graph layout using responsive components and optimize data storage formats. | Yes                   |
 
 # 4. Repository
 [GitHub Repository](https://github.com/lhiguitab/HoopXpert)
@@ -59,13 +61,17 @@
 
 ## 6.3. Retrospective
 ### - What should we continue to do (best practices)?
-
+- For future projects we know that we must plan the sprint, including requirements and activities with deadlines, always taking into account the delivery dates.
+- Distribute work effectively, both in sub-teams and individually, using agile development methods and GitHub as the main development tool.
 
 ### - What should we start doing (process improvements)?
-
+- Compliance with metrics and deadlines for delivery of requirements must always be taken into account so that we can keep control and better manage the project.
+- Develop good communication to efficiently develop projects in the future.
 
 ### - What should we stop doing (process problems and bottlenecks)?
-
+- Spending too much time stuck on problems unnecessarily. Stop thinking so much time on small problems as they can delay project development.
+- Merge everyone's work only at the end, to avoid merging conflicts.
+- Leave requirements to the last week of the sprint. It is necessary to comply with the proposed metrics so as not to impair the flow of the project.
 
 # 7. Sprint Review
 [Pitch Link](https://github.com/lhiguitab/HoopXpert/wiki/Pitch)
