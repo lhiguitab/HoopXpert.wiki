@@ -25,12 +25,12 @@
 # 2. System design
 ## 2.1. Deployment View
 ![WhatsApp Image 2025-05-15 at 7 17 47 AM](https://github.com/user-attachments/assets/a2bd8d37-8955-4ffe-8016-c4077f38e90e)
-
 ### Changes Made.
-
+The deployment diagram did not have many changes, I added the mobile cliente, took away the external of the open AI becuase we did not use it, changed google cloud for AWS in which we used EC2, everything else we ketp it the same.
 ## 2.2. Implementation View
 ![WhatsApp Image 2025-04-24 at 10 45 17 AM](https://github.com/user-attachments/assets/c3e25176-e0c2-40fe-b66f-6da20f6374a1)
 ### Changes Made.
+
 
 ## 2.3. Data Model
 ![image](https://github.com/user-attachments/assets/9603895e-4d1f-4f8c-a0de-8c9799c9f28a)
