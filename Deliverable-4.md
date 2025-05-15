@@ -24,7 +24,8 @@
 
 # 2. System design
 ## 2.1. Deployment View
-![WhatsApp Image 2025-03-20 at 9 49 14 AM](https://github.com/user-attachments/assets/84ed9be8-4d14-4712-9dab-b153fc804f8c)
+![WhatsApp Image 2025-05-14 at 10 18 13 PM](https://github.com/user-attachments/assets/c1c0fea9-c86b-43db-ae61-4f8440b87722)
+
 ### Changes Made.
 
 ## 2.2. Implementation View
