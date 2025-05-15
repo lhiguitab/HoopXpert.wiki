@@ -1,10 +1,10 @@
 # Daniel Arcila Salazar
 ## What did you do last week?
-
+I finished implementing the weekly analysis performance requirement, did some upgrades to the tracking progress and also did some changes to the diagrams so they look more alike to our final web app.
 ## What will you do this week?
-
+We are going to give the final touches to the web app more oriented to the UI and UX .
 ## Is there an obstacle?
-
+None.
 ***
 
 # Lucas Higuita Bedoya
