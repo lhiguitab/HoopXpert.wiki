@@ -29,8 +29,12 @@
 The deployment diagram did not have many changes, I added the mobile cliente, took away the external of the open AI becuase we did not use it, changed google cloud for AWS in which we used EC2, everything else we ketp it the same.
 ## 2.2. Implementation View
 ![WhatsApp Image 2025-04-24 at 10 45 17 AM](https://github.com/user-attachments/assets/c3e25176-e0c2-40fe-b66f-6da20f6374a1)
-### Changes Made.
+### Description of the components.
+The user component have all the requirements related to the sign up and the profile of the user, including the templates of the first screen that the user sees when he gets into the app, and all the logical part of the users login. 
 
+The workout component contains the biggest part of the project, it has most of the functional requiremnets, it is the core of the project, this component has all the CRUD for the workouts, drills for real game situations and for each position, the recovery plans, the clanedar with the workouts and the forms to track the progress.
+
+The HoopXpert component is the base of the project it contains the base template for all the web app, settings file and the principals URLs for the main page also in the HoopXpert component is where the weekly analysis performance is shown.
 
 ## 2.3. Data Model
 ![image](https://github.com/user-attachments/assets/9603895e-4d1f-4f8c-a0de-8c9799c9f28a)
