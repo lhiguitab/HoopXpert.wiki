@@ -75,3 +75,8 @@ Now this diagram shows all the data stored in the project database.
 
 # 7. Sprint Review
 [Pitch Link](https://github.com/lhiguitab/HoopXpert/wiki/Pitch)
+
+
+![WhatsApp Image 2025-05-14 at 7 03 04 PM](https://github.com/user-attachments/assets/be97c3af-500d-46d7-8d8d-92e4447ccefa)
+![WhatsApp Image 2025-05-14 at 7 19 29 PM](https://github.com/user-attachments/assets/048e9012-de19-4d84-8054-91514ea8bb7a)
+
