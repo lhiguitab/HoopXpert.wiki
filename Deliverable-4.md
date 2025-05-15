@@ -46,7 +46,8 @@ Now this diagram shows all the data stored in the project database.
 | Ability to track average weight per exercise to notice progress more quickly. | Implement tracking and display of average weight lifted per exercise over time. | No                   |
 | Intuitive and user-friendly interaction. Very short response time. | Enhance personalized user experience by generating workout plans based on preferences. | Yes                   |
 | Graph organization and data storage could improve, as they take up the whole page. | Redesign graph layout using responsive components and optimize data storage formats. | Yes                   |
-
+| There are not any options to translate the web app to spanish. | Allow the user to change the language of the web app Add, so the user could see it also in spanish. | No
+| The calendar does not show the exact hour of the workouts added. | Allow the user to add the exact hour with the date, to plann his workout in the calendar. | Yes
 # 4. Repository
 [GitHub Repository](https://github.com/lhiguitab/HoopXpert)
 
